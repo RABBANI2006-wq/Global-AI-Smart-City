@@ -1,0 +1,4 @@
+{ "name": "global-ai-smart-city", "private": true,
+  "scripts": {
+    "install:all": "npm i --prefix gateway && npm i --prefix services/data-service && npm i --prefix services/chat-service && npm i --prefix client",
+    "dev": "npx concurrently -n data,chat,gw,ui \"npm start --prefix services/data-service\" \"npm start --prefix services/chat-service\" \"npm start --prefix gateway\" \"npm run dev --prefix client\"" } }
